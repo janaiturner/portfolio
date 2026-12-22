@@ -490,6 +490,11 @@ img.actual-mockup {
     max-width: 100%;
     height: auto;
     }
+
+img.actual-logo {
+    max-width: 1024px;
+    height: auto;
+    }
   
   iframe.kindergarden{
     width: 428px;
